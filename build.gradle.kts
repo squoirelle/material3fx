@@ -14,7 +14,7 @@ subprojects {
     apply(plugin = "java-library")
 
     group = "io.github.squoirelle"
-    version = "0.2.0-SNAPSHOT"
+    version = "0.2.0"
 
     repositories {
         mavenCentral()

@@ -32,7 +32,7 @@ To test a combination: `./gradlew :material3fx:test -Pjdk=21 -Pjavafx=22.0.2`.
 ```kotlin
 // build.gradle.kts
 dependencies {
-    implementation("io.github.squoirelle:material3fx:0.1.0")
+    implementation("io.github.squoirelle:material3fx:0.2.0")
 }
 ```
 
@@ -40,7 +40,7 @@ dependencies {
 <dependency>
     <groupId>io.github.squoirelle</groupId>
     <artifactId>material3fx</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0</version>
 </dependency>
 ```
 
